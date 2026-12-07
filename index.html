@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en" class="t-dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ONOME ESSENCE PRESS — Cocktails · Good Vibes · Great Moments</title>
+  <meta name="description" content="ONOME ESSENCE PRESS: a cocktail bar and essence shop built around cold-pressed botanicals. Small-batch cocktails, the classics pressed fresh, and bottled essences to take home.">
+  <meta name="theme-color" content="#12100E">
+  <link rel="icon" href="images/logo.jpg">
+
+  <meta property="og:title" content="ONOME ESSENCE PRESS">
+  <meta property="og:description" content="Cocktails · Good Vibes · Great Moments. Every glass starts with the press.">
+  <meta property="og:image" content="images/logo.jpg">
+  <meta property="og:type" content="website">
+
+  <!-- Apply saved theme before paint so the page never flashes the wrong colours -->
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('onome-theme');
+        if (t === 'light' || t === 'dark') document.documentElement.className = 't-' + t;
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300;1,9..144,400&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ================= NAVIGATION ================= -->
+  <header class="site-header">
+    <nav class="nav" aria-label="Main">
+      <a href="#top" class="brand" aria-label="ONOME ESSENCE PRESS home">
+        <img class="brand__logo" src="images/logo.jpg" alt="ONOME ESSENCE PRESS logo" width="64" height="64">
+        <span class="brand__text">
+          <span class="brand__name">ONOME <span>ESSENCE</span> PRESS</span>
+          <span class="brand__tag">Cocktails · Good Vibes · Great Moments</span>
+        </span>
+      </a>
+
+      <div class="nav__menu">
+        <ul class="nav__links">
+          <li><a href="#menu">Cocktails</a></li>
+          <li><a href="#classics">Classics</a></li>
+          <li><a href="#press">The Press</a></li>
+          <li><a href="#essences">Essences</a></li>
+          <li><a href="#journal">Journal</a></li>
+          <li><a href="#visit">Visit</a></li>
+        </ul>
+        <div class="nav__actions">
+          <a href="#visit" class="btn btn--gold nav__book">Book a table</a>
+          <a href="#essences" class="icon-btn" id="cartButton" aria-label="Cart, 0 items" title="Cart">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 7h14l-1.2 12.2a1 1 0 0 1-1 .8H7.2a1 1 0 0 1-1-.8z"/><path d="M9 7V5a3 3 0 0 1 6 0v2"/></svg>
+            <span class="badge" data-cart-count aria-hidden="true">0</span>
+          </a>
+          <button type="button" class="icon-btn" id="themeToggle" aria-label="Switch to light mode" title="Light mode">
+            <svg class="icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+            <svg class="icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg>
+          </button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- ================= HERO ================= -->
+    <section id="top" class="hero">
+      <div class="hero__copy">
+        <p class="eyebrow">Cold-pressed botanicals · Small-batch cocktails</p>
+        <h1 class="hero__title">Every glass starts<br><em>with the press.</em></h1>
+        <p class="hero__text">We press fruit, peel, root and leaf to order, then build cocktails around what comes out. Bright, honest, and poured the moment it's made.</p>
+        <div class="hero__cta">
+          <a href="#menu" class="btn btn--gold">Explore the menu</a>
+          <a href="#press" class="btn btn--outline">How we press</a>
+        </div>
+      </div>
+      <div class="hero__art">
+        <figure class="arch" style="margin:0">
+          <img src="images/blood-moon.svg" alt="Blood Moon cocktail: a tall glass fading from orange to deep red, topped with a dried orange wheel">
+          <figcaption class="arch__label">
+            <div>
+              <p class="arch__kicker">HOUSE SIGNATURE</p>
+              <p class="arch__name">Blood Moon</p>
+            </div>
+            <span class="arch__swatch"><span class="swatch" style="background:#C9452F"></span>Sunset ember</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ================= INGREDIENT STRIP ================= -->
+    <ul class="strip" aria-label="Botanicals we press">
+      <li>Yuzu</li><li>Hibiscus</li><li>Ginger root</li><li>Lemongrass</li><li>Blood orange</li><li>Shiso</li>
+    </ul>
+
+    <!-- ================= PRESSED TONIGHT ================= -->
+    <section id="menu" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">The menu</p>
+            <h2 class="h2">Pressed tonight</h2>
+          </div>
+          <div class="filters" role="group" aria-label="Filter by base spirit" id="filters"></div>
+        </div>
+        <div class="grid grid--drinks" id="drinkGrid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- ================= CLASSICS ================= -->
+    <section id="classics" class="section section--ruled">
+      <div class="container">
+        <div class="section-head" style="margin-bottom:48px">
+          <div>
+            <p class="eyebrow">Always on the bar</p>
+            <h2 class="h2">The <em>classics</em>, pressed fresh</h2>
+          </div>
+          <p class="classics-intro">Twelve cocktails every bar should know, made with juice pressed the moment you order.</p>
+        </div>
+        <ol class="classics" id="classicsList"></ol>
+      </div>
+    </section>
+
+    <!-- ================= THE PRESS ================= -->
+    <section id="press" class="section band">
+      <div class="container">
+        <p class="eyebrow">The press</p>
+        <h2 class="h2">Three steps from <em>garden</em> to <em>glass</em>.</h2>
+        <ol class="steps">
+          <li class="step">
+            <span class="step__num" aria-hidden="true">01</span>
+            <h3 class="step__title">Source</h3>
+            <p class="step__text">Fruit, roots and herbs chosen at their peak, in season, from growers we know by name.</p>
+          </li>
+          <li class="step">
+            <span class="step__num" aria-hidden="true">02</span>
+            <h3 class="step__title">Press</h3>
+            <p class="step__text">Cold-pressed to order, never heated, so every essence keeps its full aroma and colour.</p>
+          </li>
+          <li class="step">
+            <span class="step__num" aria-hidden="true">03</span>
+            <h3 class="step__title">Pour</h3>
+            <p class="step__text">Balanced with spirit, acid and a little patience, then served within minutes of pressing.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ================= SHOP ESSENCES ================= -->
+    <section id="essences" class="section section--ruled">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Take it home</p>
+            <h2 class="h2">Shop essences</h2>
+            <p class="lede">The pressed cordials behind our bar, bottled for yours. Add spirit, ice and a little curiosity.</p>
+          </div>
+          <div class="cart-pill" aria-live="polite">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 7h14l-1.2 12.2a1 1 0 0 1-1 .8H7.2a1 1 0 0 1-1-.8z"/><path d="M9 7V5a3 3 0 0 1 6 0v2"/></svg>
+            <span>Cart · <span data-cart-count>0</span></span>
+          </div>
+        </div>
+        <div class="grid grid--essences" id="essenceGrid"></div>
+      </div>
+    </section>
+
+    <!-- ================= JOURNAL ================= -->
+    <section id="journal" class="section section--ruled">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="h2">From the journal</h2>
+          <a href="#journal" class="link-gold" style="font-size:15px">All stories →</a>
+        </div>
+        <div class="journal">
+          <a href="#journal" class="story">
+            <p class="story__kicker">Technique</p>
+            <h3 class="story__title">Why we never heat a citrus essence</h3>
+          </a>
+          <a href="#journal" class="story">
+            <p class="story__kicker">At home</p>
+            <h3 class="story__title">Five builds for one bottle of hibiscus cordial</h3>
+          </a>
+          <a href="#journal" class="story">
+            <p class="story__kicker">Seasonal</p>
+            <h3 class="story__title">What's coming off the press this winter</h3>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= VISIT & CONTACT ================= -->
+    <section id="visit" class="visit">
+      <div class="container">
+        <div class="visit__panel">
+          <div class="visit__info">
+            <h2 class="visit__title">Pull up a stool.</h2>
+            <p>[YOUR ADDRESS]</p>
+            <p>[OPENING HOURS]</p>
+            <div class="visit__links">
+              <a href="tel:+2349079476212" class="pill-ink">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg>
+                Call us · 0907 947 6212
+              </a>
+              <a href="https://www.instagram.com/OnomeGrill" target="_blank" rel="noopener" class="pill-ink">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+                @OnomeGrill
+              </a>
+            </div>
+            <a href="mailto:favourogenekokoaye@gmail.com" class="visit__email">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+              favourogenekokoaye@gmail.com
+            </a>
+          </div>
+
+          <form class="newsletter" id="newsletter" novalidate>
+            <label for="email">Get new pressings in your inbox</label>
+            <div class="newsletter__row">
+              <input id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
+              <button type="submit">Subscribe</button>
+            </div>
+            <p class="newsletter__msg" id="newsletterMsg" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="footer">
+      <span class="footer__brand">ONOME ESSENCE PRESS</span>
+      <span>Please enjoy responsibly.</span>
+      <div class="footer__links">
+        <a href="https://www.instagram.com/OnomeGrill" target="_blank" rel="noopener">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+          @OnomeGrill
+        </a>
+        <a href="tel:+2349079476212">0907 947 6212</a>
+        <a href="mailto:favourogenekokoaye@gmail.com">Email us</a>
+        <a href="#top">Careers</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
