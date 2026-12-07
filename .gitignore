@@ -2,3 +2,8 @@ desktop.ini
 Thumbs.db
 .DS_Store
 .vscode/
+
+# Environment files (keep secrets out of git)
+.env
+.env.*
+!.env.example
