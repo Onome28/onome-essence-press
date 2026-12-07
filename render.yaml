@@ -1,0 +1,18 @@
+# Render Blueprint: lets you create the service in one click.
+services:
+  - type: web
+    name: onome-essence-press
+    runtime: node
+    plan: free
+    buildCommand: npm ci && npm run build
+    startCommand: npm start
+    healthCheckPath: /
+    envVars:
+      - key: NODE_VERSION
+        value: "20"
+      - key: SITE_URL
+        sync: false
+      - key: PAYSTACK_SECRET_KEY
+        sync: false
+      - key: BUTTONDOWN_API_KEY
+        sync: false
