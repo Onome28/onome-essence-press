@@ -4,36 +4,63 @@ Website for **ONOME ESSENCE PRESS**, a cocktail bar and essence shop built aroun
 
 *Cocktails · Good Vibes · Great Moments*
 
-## Run it
+## Stack
 
-No build step. Open `index.html` in a browser.
+- **Vite** for the front end (vanilla JavaScript modules, no framework)
+- **Netlify** for hosting, with **Netlify Functions** as the server side
+- **Paystack** for card and bank payments (Nigeria, in naira)
+- **Buttondown** for the newsletter list
+
+## Run it locally
+
+Requires Node.js 20 or newer.
+
+```powershell
+npm install
+npm run dev        # development server at http://localhost:5173
+npm test           # runs the pricing tests
+npm run build      # production build into dist/
+npm run preview    # serves the production build at http://localhost:4173
+```
+
+Checkout, order confirmation and the newsletter need the serverless functions, which only run on Netlify. Locally they show a friendly "not available" message.
 
 ## Edit content
 
-Prices, names, bottle sizes and descriptions for the cocktails, classics and essences live in [`js/data.js`](js/data.js).
-The address and opening hours are in the Visit section of [`index.html`](index.html).
+Prices, names, bottle sizes and descriptions live in [`src/data/menu.js`](src/data/menu.js).
+Prices are whole naira. The server uses the same file to charge customers, so a price changed there is the price that gets charged.
+
+Address, hours, phone and email are in the `venue` block at the top of that file.
 
 ## Structure
 
 ```
-index.html        page markup
-css/styles.css    dark & light themes, layout
-js/data.js        menu and shop content
-js/main.js        theme toggle, spirit filter, cart, newsletter
-images/           logo and cocktail photos
+index.html                 page markup
+src/main.js                theme, filters, cart, checkout, newsletter
+src/styles.css             dark and light themes, responsive layout
+src/data/menu.js           menu, shop, venue and journal content
+public/                    files copied as-is (images, theme-init.js)
+netlify/functions/         checkout, verify, subscribe (server side)
+netlify/lib/               shared helpers and order pricing
+netlify.toml               build settings, API routes, security headers
+tests/                     automated tests
 ```
 
-## Environment variables (.env)
+## Go live: set up these services
 
-The site needs no environment variables today: it is plain HTML, CSS and JavaScript with no server.
+1. **Hosting.** Push this repository to GitHub, then in Netlify choose *Add new site > Import from Git*. Netlify reads `netlify.toml` and builds automatically.
+2. **Environment variables.** In Netlify, go to *Site settings > Environment variables* and add the values from [`.env.example`](.env.example):
+   - `SITE_URL`: your live address, for example `https://your-domain.com`
+   - `PAYSTACK_SECRET_KEY`: from the Paystack dashboard. Use a test key (`sk_test_…`) first, then the live key (`sk_live_…`).
+   - `BUTTONDOWN_API_KEY`: from Buttondown, *Settings > API*
+3. **Before launch, fill in** the placeholders in `src/data/menu.js` (address, hours, cocktail prices) and in the essence bottle sizes.
 
-If you later add a service that needs a secret (for example a mailing-list API key for the newsletter form, or a payment key for checkout):
+For local testing of the functions, copy `.env.example` to `.env` and fill it in. `.env` is git-ignored, so it is never uploaded.
 
-1. Put the values in a file named `.env` in the project root, one per line:
-   ```
-   NEWSLETTER_API_KEY=your-key-here
-   ```
-2. Never commit it. `.gitignore` already excludes `.env` and `.env.*`, so these files are never uploaded to GitHub.
-3. If you want to show others which variables are needed, commit a `.env.example` with the names and empty values. It is the one exception allowed by `.gitignore`.
+**Important:** never put a secret key in `src/`. Anything in `src/` runs in the visitor's browser and can be read by anyone. Secret keys belong only in `netlify/` and in Netlify's environment variables.
 
-**Important:** anything inside `js/` runs in the visitor's browser and can be read by anyone. A secret key must only be used by server-side code, such as a serverless function on Netlify or Vercel, never placed in `js/main.js` or `js/data.js`.
+## Accessibility and responsiveness
+
+- Works from 320px phones to large desktops, with no horizontal scrolling.
+- Dark and light themes follow the visitor's saved choice.
+- Keyboard-friendly cart drawer (Esc closes it), visible focus outlines, and reduced-motion support.
